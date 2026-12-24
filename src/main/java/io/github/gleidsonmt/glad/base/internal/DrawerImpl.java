@@ -97,6 +97,11 @@ public class DrawerImpl extends DialogAbstract<Drawer> implements Drawer {
         timeline.setRate(1);
         timeline.play();
 
+        timeline.setOnFinished(e -> {
+            this.content.setTranslateX(0);
+            this.content.setTranslateY(0);
+        });
+
     }
 
     @Override
