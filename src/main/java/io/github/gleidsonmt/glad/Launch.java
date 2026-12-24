@@ -9,6 +9,6 @@ public class Launch {
     public static MODE mode = MODE.RUN;
 
     public enum MODE {
-        DEV, RUN, DEBUG
+        DEV, RUN, DEBUG, BACKGROUND;
     }
 }

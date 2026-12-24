@@ -91,7 +91,8 @@ public abstract class FlowItemAbstract<T> implements FlowItem<T> {
 //        if (root.getChildren().size() > 2) return;
         showing = false;
         reset();
-        root.getForeground().restyle(WrapperEffect.NONE, 999);
+        root.getForeground().restyle(WrapperEffect.NONE, 7);
+//        root.toBack();
     }
 
     public void reset() {
