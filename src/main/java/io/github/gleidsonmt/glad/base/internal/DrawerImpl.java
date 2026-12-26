@@ -71,6 +71,7 @@ public class DrawerImpl extends DialogAbstract<Drawer> implements Drawer {
 
         super.show();
 
+        this.content.setViewOrder(1);
         Timeline timeline = new Timeline();
 
 //
