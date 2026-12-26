@@ -1,5 +1,3 @@
-
-
 package io.github.gleidsonmt.glad.base.drawer;
 
 import io.github.gleidsonmt.glad.drawer.DrawerItem;
