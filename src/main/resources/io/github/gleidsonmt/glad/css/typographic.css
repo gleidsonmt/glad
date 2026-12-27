@@ -10,7 +10,7 @@
 Label,
 Button,
 Text {
-    -fx-font-family: "Poppins Regular";
+    -fx-font-family: "Instrument Sans Medium";
     -fx-fill: -text-color;
     -fx-font-smoothing-type: gray;
     -fx-stroke: transparent;
@@ -27,6 +27,7 @@ Text {
 }
 
 .text {
+
     -fx-fill: -text-color;
 }
 
@@ -42,6 +43,14 @@ Text {
 
 .font-instagram {
     -fx-font-family: "Instagram Sans";
+}
+
+.font-instrument {
+    -fx-font-family: "Instrument Sans Regular";
+}
+
+.font-instrument-bold {
+    -fx-font-family: "Instrument Sans Bold";
 }
 
 .font-instagram-light {

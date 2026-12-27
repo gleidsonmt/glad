@@ -11,6 +11,7 @@ import io.github.gleidsonmt.glad.errors.ExecutionEventError;
 import javafx.beans.property.ObjectProperty;
 import javafx.beans.property.SimpleObjectProperty;
 import javafx.scene.Node;
+import javafx.scene.text.Font;
 
 /**
  * @author Gleidson Neves da Silveira | <a href="mailto:gleidisonmt@gmail.com">gleidisonmt@gmail.com</a> <br>
@@ -56,6 +57,9 @@ public class Root extends AbstractContainer<DefaultBreak> {
                 newValue.addEventFilter(ExecutionEventError.ACTION_ERROR, _ -> {
                     // testing future implementations
                 });
+
+
+
             }
         });
     }

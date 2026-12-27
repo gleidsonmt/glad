@@ -11,7 +11,8 @@ import org.jetbrains.annotations.Contract;
 public enum Font implements Neutral {
 
     INSTAGRAM("instagram.css"),
-    POPPINS("poppins.css");
+    POPPINS("poppins.css"),
+    INSTRUMENT("instrument.css");
 
     private final String url;
 

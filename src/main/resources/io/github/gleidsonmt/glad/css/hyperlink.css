@@ -7,7 +7,6 @@
 .hyperlink .text {
     -fx-fill: -fx-accent;
     -fx-font-weight: bold;
-    -fx-font-family: Poppins Regular;
 }
 
 .hyperlink {

@@ -14,10 +14,9 @@
 }
 
 #drawer .drawer-item:selected .text {
-    -fx-font-family: "Instagram Sans";
+
     -fx-font-size: 14px;
     -fx-font-smoothing: lcd;
-    -fx-font-weight: bold;
 }
 
 #drawer .drawer-item {

@@ -102,13 +102,6 @@ public class SideNav extends VBox {
         VBox.setVgrow(container, Priority.ALWAYS);
         this.setPrefWidth(250);
 
-//
-//        currentModule.addListener((_, _, newValue) -> group.getToggles().forEach(e -> {
-//            if (e.getUserData() == newValue) {
-//                group.selectToggle(e);
-//            }
-//        }));
-//
         group.selectedToggleProperty().addListener((_, oldValue, newValue) -> {
             if (newValue != null) {
                 r((ToggleButton) newValue, true);
@@ -140,7 +133,6 @@ public class SideNav extends VBox {
 //            currentModule.setValue((ModuleView) group.getToggles().getFirst().getUserData());
 //        }
 //        });
-
     }
 
     public void select(Module module) {

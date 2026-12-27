@@ -1,0 +1,16 @@
+@font-face {
+    font-family: "Instrument Sans Regular";
+    font-style: normal;
+    font-weight: 400;
+    src: url('Instrument-Sans-Regular.ttf');
+}
+
+@font-face {
+    font-family: "Instrument Sans Bold";
+    src: url('Instrument-Sans-Bold.ttf');
+}
+
+@font-face {
+    font-family: 'Instrument Sans Medium';
+    src: url('Instrument-Sans-Medium.ttf');
+}

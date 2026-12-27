@@ -66,7 +66,7 @@ public class ThemeProvider {
                     scene.getStylesheets().add(Resources.getCss(el.getUrl()));
                 }
             }
-            install(scene, Font.POPPINS);
+            install(scene, Font.INSTRUMENT);
             install(scene, Drawer.DEFAULT);
             return;
         }

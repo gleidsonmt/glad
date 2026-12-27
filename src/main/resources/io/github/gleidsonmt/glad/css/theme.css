@@ -14,10 +14,7 @@
     -fx-background: white;
     -bar-color: -fx-accent;
     -track-color: -light-gray;
-}
 
-.text {
-    -fx-font-family: Poppins Regular;
 }
 
 .root:dark-theme {
