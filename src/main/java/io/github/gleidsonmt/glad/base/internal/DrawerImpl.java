@@ -3,6 +3,7 @@ package io.github.gleidsonmt.glad.base.internal;
 import io.github.gleidsonmt.glad.base.Anchor;
 import io.github.gleidsonmt.glad.base.Drawer;
 import io.github.gleidsonmt.glad.base.Root;
+import javafx.animation.Animation;
 import javafx.animation.KeyFrame;
 import javafx.animation.KeyValue;
 import javafx.animation.Timeline;
@@ -42,6 +43,8 @@ public class DrawerImpl extends DialogAbstract<Drawer> implements Drawer {
         show(Pos.CENTER_LEFT, Anchor.LEFT);
     }
 
+    private Timeline timeline = new Timeline();
+
     public void show(Pos pos, Anchor anchor) {
         if (showing) return;
 
@@ -72,9 +75,13 @@ public class DrawerImpl extends DialogAbstract<Drawer> implements Drawer {
         super.show();
 
         this.content.setViewOrder(1);
-        Timeline timeline = new Timeline();
 
-//
+
+        if (timeline.getStatus() == Animation.Status.RUNNING) {
+            return;
+        }
+
+
         switch (pos.getHpos()) {
             case LEFT -> {
                 timeline.getKeyFrames().setAll(
