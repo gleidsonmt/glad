@@ -6,11 +6,9 @@
 
 
 /*.text,*/
-/*.label,*/
 Label,
 Button,
 Text {
-    -fx-font-family: "Instrument Sans Medium";
     -fx-fill: -text-color;
     -fx-font-smoothing-type: gray;
     -fx-stroke: transparent;

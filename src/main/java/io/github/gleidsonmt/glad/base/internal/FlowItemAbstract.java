@@ -1,18 +1,17 @@
-
-
 package io.github.gleidsonmt.glad.base.internal;
 
 import io.github.gleidsonmt.glad.base.Anchor;
 import io.github.gleidsonmt.glad.base.FlowItem;
 import io.github.gleidsonmt.glad.base.Root;
 import io.github.gleidsonmt.glad.base.dialog.WrapperEffect;
-import javafx.beans.property.BooleanProperty;
-import javafx.beans.property.SimpleBooleanProperty;
-import javafx.beans.value.ChangeListener;
-import javafx.beans.value.ObservableValue;
 import javafx.geometry.Insets;
 import javafx.geometry.Pos;
 import javafx.scene.Node;
+import javafx.scene.layout.BorderPane;
+import javafx.scene.layout.Region;
+
+import java.util.logging.Logger;
+
 
 /**
  * @author Gleidson Neves da Silveira | <a href="mailto:gleidisonmt@gmail.com">gleidisonmt@gmail.com</a> <br>
@@ -21,7 +20,7 @@ import javafx.scene.Node;
 @SuppressWarnings("unchecked")
 public abstract class FlowItemAbstract<T> implements FlowItem<T> {
 
-    protected Node content;
+    protected Region content;
     protected Pos pos;
     protected Insets insets = Insets.EMPTY;
     protected Anchor anchor = Anchor.NONE;
@@ -54,13 +53,6 @@ public abstract class FlowItemAbstract<T> implements FlowItem<T> {
         return (T) this;
     }
 
-    @Deprecated(forRemoval = true)
-    @Override
-    public T block() {
-        this.block = true;
-        return (T) this;
-    }
-
     @Override
     public T with(WrapperEffect wrapperEffect) {
         this.with = wrapperEffect;
@@ -81,18 +73,31 @@ public abstract class FlowItemAbstract<T> implements FlowItem<T> {
     @Override
     public void show() {
         showing = true;
-//        if (root.isBlocked()) {
-//            root.getForeground().restyle(with);
-//        }
     }
 
     @Override
     public void hide() {
-//        if (root.getChildren().size() > 2) return;
         showing = false;
+
+        if (this.content == null) { return; }
+
+        root.getChildren().remove(this.content);
+
+        // scenicView adds some nodes in the stage...
+        // this line does ignore it to count the size of the items in root
+        var items = root.getChildren().stream().filter(el -> {
+            if (el.getId() == null) return true;
+            else return !el.getId().startsWith("FXConnector");
+        }).count();
+
+
+        if (items == 2) { // there's no need to a foreground
+            root.getForeground().order(7);
+        } else {
+            root.getForeground().order(7 - items);
+        }
+        
         reset();
-        root.getForeground().restyle(WrapperEffect.NONE, 7);
-//        root.toBack();
     }
 
     public void reset() {

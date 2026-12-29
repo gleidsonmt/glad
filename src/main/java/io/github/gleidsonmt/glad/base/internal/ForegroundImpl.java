@@ -69,6 +69,11 @@ public class ForegroundImpl extends StackPane implements Foreground {
     }
 
     @Override
+    public void order(double order) {
+        this.setViewOrder(order);
+    }
+
+    @Override
     public void show() {
         this.toFront();
     }

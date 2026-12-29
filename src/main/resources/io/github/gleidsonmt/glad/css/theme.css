@@ -45,7 +45,6 @@
     -fx-fill: -text-color;
 }
 
-
 .button-list {
     -fx-padding: 2px;
    -fx-background-color: -fx-foreground;
