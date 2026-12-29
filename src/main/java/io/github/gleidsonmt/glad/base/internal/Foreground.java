@@ -36,4 +36,6 @@ public interface Foreground {
 
     void restyle(WrapperEffect effect, double order);
 
+    void order(double order);
+
 }
