@@ -2,7 +2,6 @@ package io.github.gleidsonmt.glad.base.internal;
 
 import io.github.gleidsonmt.glad.base.Flow;
 import io.github.gleidsonmt.glad.base.Root;
-import javafx.beans.value.ChangeListener;
 import javafx.geometry.HPos;
 import javafx.geometry.Insets;
 import javafx.geometry.Pos;
@@ -46,14 +45,18 @@ public class FlowImpl extends DialogAbstract<Flow> implements Flow {
         showing = false;
     }
 
+    /*
+    * I just don't rembmer why put this here :D
+     */
+    @Deprecated
     @Override
     public boolean fits(Region node) {
 
         if (node.getPrefWidth() >= root.getWidth()) return false;
         if (node.getPrefHeight() >= root.getHeight()) return false;
         if (node.getMinHeight() >= root.getHeight()) return false;
-//        if (node.getHeight() >= root.getHeight()) return false;
-//        if (node.getWidth() >= root.getWidth()) return false;
+        if (node.getHeight() >= root.getHeight()) return false;
+        if (node.getWidth() >= root.getWidth()) return false;
         return !(node.getMinWidth() >= root.getWidth());
     }
 
@@ -376,11 +379,5 @@ public class FlowImpl extends DialogAbstract<Flow> implements Flow {
             }
         }
         super.show();
-    }
-
-    @Override
-    public void hide() {
-        root.getChildren().remove(this.content);
-        reset();
     }
 }
