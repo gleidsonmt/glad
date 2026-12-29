@@ -3101,6 +3101,10 @@
     -fx-border-width: 0px 0px 0px 4px;
 }
 
+.border-b-2 {
+    -fx-border-width: 0px 0px 2px 0px;
+}
+
 /* @Border-color */
 
 .border-theme {
