@@ -98,13 +98,13 @@ public class Root extends AbstractContainer<DefaultBreak> {
 
     public void unblock() {
         this.block = false;
-        foreground.restyle(WrapperEffect.NONE, 7);
+//        foreground.restyle(WrapperEffect.NONE, 5);
 //
-        if (behavior.drawer() != null) behavior.drawer().hide();
-        if (behavior.alert() != null) behavior.alert().hide();
-        if (behavior.dialog() != null) behavior.dialog().hide();
+//        if (behavior.drawer() != null) behavior.drawer().hide();
+//        if (behavior.alert() != null) behavior.alert().hide();
+//        if (behavior.dialog() != null) behavior.dialog().hide();
 //        if (!isBlocked()) return;
-        getChildren().remove((Node) foreground);
+//        getChildren().remove((Node) foreground);
     }
 
     public boolean isBlocked() {

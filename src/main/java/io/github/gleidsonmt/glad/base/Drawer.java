@@ -9,12 +9,9 @@
 
 package io.github.gleidsonmt.glad.base;
 
-import io.github.gleidsonmt.glad.base.dialog.Alert;
 import io.github.gleidsonmt.glad.base.dialog.WrapperEffect;
-import io.github.gleidsonmt.glad.base.internal.ContentItem;
-import io.github.gleidsonmt.glad.base.internal.DialogBase;
 import javafx.geometry.Pos;
-import javafx.scene.Node;
+import javafx.scene.layout.Region;
 
 /**
  * Description:
@@ -28,7 +25,7 @@ public interface Drawer {
 
     Drawer with(String wrapperEffect);
 
-    Drawer content(Node content);
+    Drawer content(Region content);
 
     void show();
 

@@ -41,6 +41,7 @@ public class AlertImpl extends DialogAbstract<Alert> implements Alert {
 
     private void open(String title, Node node, AlertType alertType, Button... buttons) {
         alert = new AlertLayout(title, node, alertType);
+        alert.setViewOrder(1);
 
         if (node == null) {
             throw new RuntimeException("Error alert can invoke a null node.");
@@ -65,7 +66,7 @@ public class AlertImpl extends DialogAbstract<Alert> implements Alert {
             });
         }
 
-        root.getForeground().restyle(with);
+        root.getForeground().restyle(with, 2);
         root.block();
 
         root.flow()
